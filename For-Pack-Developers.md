@@ -14,4 +14,4 @@ Weapon items, armour items, and mobs are given stats via json files located in r
 
 These json files _could_ technically be created manually, it would be incredibly tedious and time-consuming to do so. This is where Skada's auto-generation system comes in.
 
-First,
+WIP
