@@ -6,5 +6,5 @@ To get started, you're going to need a datapack to fully make use of Skada's fea
     "pack_format": 15,
     "description": "(your description here)"
   }
-}`
+}`.
 You should now technically have a functioning datapack, fit to be put in the datapacks folder in any world folder for 1.20.1. However, this datapack doesn't actually do anything yet, so let's add some content.
