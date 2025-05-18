@@ -22,10 +22,14 @@ But generating the files with all the items listed is just scratching the surfac
 
 ## Weapons
 
-When the generation algorithm looks at a weapon item, there are two things it's looking for. Its material, and its form. The easiest way to understand this is to look at some examples. 
-Diamond sword? **Material: diamond, form: sword.**
-Golden axe? **Material: gold, form: axe.**
-Iron pickaxe? **Material: iron, form: pickaxe.**
+When the generation algorithm looks at a weapon item, there are two things it's looking for. Its material, and its form. The easiest way to understand this is to look at some examples:
+<br>Diamond sword? **Material: diamond, form: sword.**
+<br>Golden axe? **Material: gold, form: axe.**
+<br>Iron pickaxe? **Material: iron, form: pickaxe.**
+
+What we'll be doing here is writing information for materials and forms that Skada can use to generate stats. Skada already includes material info and form info for what already exists within vanilla minecraft, so you can go check those out for some examples, if you'd like.
+
+WIP
 
 ## Armour
 
