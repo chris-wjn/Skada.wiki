@@ -10,8 +10,10 @@ You should now technically have a functioning datapack, fit to be put in the dat
 # Overview
 Before we start, let's quickly go over how the backend of Skada works.
 
-Weapon items, armour items, and mobs are given stats via json files located in resources. There are three directories that correspond to weapons, armour, and mobs respectively, and within these directories are where the json files are stored. Each json file is named after the namespace, or ModID of a mod, and the entries of said json file are named after item or mob names. To view an example, look at the source code of Skada, where there are default json files for vanilla minecraft.
+Weapon items, armour items, and mobs are given stats via json files located in resources. There are three directories that correspond to weapons, armour, and mobs respectively, and within these directories are where the json files are stored. Each json file is named after the namespace, or ModID of a mod, and each entry of this json file corresponds to an item or mob in that namespace. To view an example, look at the source code of Skada, where there are default json files for vanilla minecraft.
 
-These json files _could_ technically be created manually, it would be incredibly tedious and time-consuming to do so. This is where Skada's auto-generation system comes in.
+These json files _could_ technically be created manually, but as you can imagine, it would be incredibly tedious and time-consuming to create a json entries for every weapon, armour piece, and mob in your modpack. This is where Skada's auto-generation system comes in. Using commands, Skada will generate these files for you.
+
+`/skada generate (weapons/armour/mobs) (all/<modID>)`
 
 WIP
