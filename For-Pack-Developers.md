@@ -18,6 +18,15 @@ These json files _could_ technically be created manually, but as you can imagine
 
 # Item Stat Auto-Generation
 
-But generating the files with all the items listed is just scratching the surface! Skada also features a way to auto-generate item stats, which should take care of a large portion of the work of balancing items for you. 
+But generating the files with all the items listed is just scratching the surface! Skada also features a way to auto-generate item stats, which should take care of a large portion of the work of balancing items for you. Weapons and armour auto-generate their stats slightly differently, so lets tackle them one at a time.
+
+## Weapons
+
+When the generation algorithm looks at a weapon item, there are two things it's looking for. Its material, and its form. The easiest way to understand this is to look at some examples. 
+Diamond sword? **Material: diamond, form: sword.**
+Golden axe? **Material: gold, form: axe.**
+Iron pickaxe? **Material: iron, form: pickaxe.**
+
+## Armour
 
 WIP
