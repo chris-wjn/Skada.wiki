@@ -18,19 +18,20 @@ These json files _could_ technically be created manually, but as you can imagine
 
 # Item Stat Auto-Generation
 
-But generating the files with all the items listed is just scratching the surface! Skada also features a way to auto-generate item stats, which should take care of a large portion of the work of balancing items for you. Weapons and armour auto-generate their stats slightly differently, so lets tackle them one at a time.
+But generating the files with all the items listed is just scratching the surface! Skada also features a way to auto-generate item stats, which should take care of a large portion of the work of balancing items for you. To generate an item's stats, Skada looks at the *material* of the item, and the *form* of the item. Material is what the item is primarily made of (diamond, iron, etc.) and the form is what the item actually _is_ (sword, axe, chestplate, etc.)
 
-## Weapons
+So how do we use materials and forms to auto-generate item stats? What we'll do is write json files that define properties for these materials and forms, which the algorithm will then combine to make a unique statline for that item.
 
-When the generation algorithm looks at a weapon item, there are two things it's looking for. Its material, and its form. The easiest way to understand this is to look at some examples:
-<br>Diamond sword? **Material: diamond, form: sword.**
-<br>Golden axe? **Material: gold, form: axe.**
-<br>Iron pickaxe? **Material: iron, form: pickaxe.**
+The properties we assign to the materials and forms of weapons and armour are a bit different, so lets tackle them individually.
 
-What we'll be doing here is writing information for materials and forms that Skada can use to generate stats. Skada already includes material info and form info for what already exists within vanilla minecraft, so you can go check those out for some examples, if you'd like.
+### Weapons
+
+In Minecraft most tools are defined as "Tiered Items." This is something that you would only know if you've taken a look at Minecraft's code, so don't worry if you haven't heard of this before. Tiers are something that are defined in java, and are how Skada identifies the "material" of a tool.
+
+Before we get to what we need to do with tiers, let's learn how to identify them in java code. If you know your way around java and Minecraft's code, you can just go to the sourcecode of whatever mod it is you want and find the Tier enum. The thing you want is just the string representation of the enum.
 
 WIP
 
-## Armour
+### Armour
 
 WIP
