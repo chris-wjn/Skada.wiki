@@ -28,7 +28,51 @@ The properties we assign to the materials and forms of weapons and armour are a 
 
 In Minecraft most tools are defined as "Tiered Items." This is something that you would only know if you've taken a look at Minecraft's code, so don't worry if you haven't heard of this before. Tiers are something that are defined in java, and are how Skada identifies the "material" of a tool.
 
-Before we get to what we need to do with tiers, let's learn how to identify them in java code. If you know your way around java and Minecraft's code, you can just go to the sourcecode of whatever mod it is you want and find the Tier enum. The thing you want is just the string representation of the enum.
+Before we get to what we need to do with tiers, let's learn how to identify them. If you know your way around java and Minecraft's code, you can just go to the sourcecode of whatever mod it is you want and find the Tier enum. The thing you want is just the string representation of the enum.
+
+If you're not a programmer, don't worry. Load up your game and get into a singleplayer world. Hold whatever item it is you want to find the tier of, and use the command `/skada get materialName`. This will tell you the exact name of what you're looking for. Make sure to note this down, because we'll need this name later.
+
+So, what properties do we ascribe to tiers?
+
+**WEIGHT**: This is the weight of the material in kilograms per cubic inch. I know it's kinda weird to mix metric and imperial, but I wanted to work with the real life material weights, and this is the best unit I could find to give values within a workable range. If you're creating values for a fictional material, make sure to look at the scale of the number that should go here by looking at my json files for the vanilla materials (diamond = 0.06, iron = 0.13, etc).
+
+**HARDNESS**: The hardness of the material, which essentially means how hard it is to scratch, dent, or otherwise deform the material in any way. I based this on Mohs Scale, which is a scale from 1-10 rating minerals' hardness. Note that when materials are very hard, they also tend to be very brittle— in real life at least.
+
+**TOUGHNESS**: The opposite of hardness, representing the material's ability to absorb energy before fracturing or breaking. It reflects how well a material can withstand impact, shock, or sudden forces without cracking. Toughness combines two properties: strength (resistance to deformation) and ductility (ability to deform without breaking). As you might expect, when materials are very tough, they tend not to be very hard. Think of plastic, for example.
+
+**FLEXIBILITY**: The ability of a material to bend or deform without breaking and then return to its original shape. In other words, it measures how much a material can flex, twist, or bend before it experiences permanent deformation or snaps.
+
+**ELEMENTAL SPREAD**: An entirely made up property, obviously. What percentage of the resultant item's damage should be converted to what element. 
+
+Now, let's actually make a json file. In your datapack, where your mcmeta file is, create the following folder structure:
+
+data/(datapackname)/generator_data/weapon/tier
+
+In this tier folder is where we'll put our tier property json files. Create a new file in this folder with the following naming convention:
+
+(namespace).(tiername).json
+
+To give an example, the ice dragon steel tier from Ice and Fire would need a json file named, iceandfire.‎dragonsteel_tier_ice.json
+
+The format of the file should look like this (this is minecraft.netherite.json):
+
+```
+{
+  "weight": 0.07,
+  "hardness": 8,
+  "toughness": 7,
+  "flexibility": 3,
+  "spread": {
+    "powerBudget": 1.0,
+    "ratios": {
+      "skada:heat": 0.5
+    }
+  }
+}
+```
+Now, what should you put for these? That's entirely up to you. Well, except one rule. **Never** put values less than or equal to 0 for weight, hardness, toughness, or flexibility. The game will crash.
+
+For spread, power budget just represents how much percentage of the weapon's damage will be kept when converting to elemental damage. Essentially just a damage modifier. In the ratios section, you can add however many elements as you want. Any extra percentage will be kept as basic damage. So, in this example, the spread field makes netherite weapons deal 50% heat 50% basic damage. But, if you changed the power budget to, say, 2.0, netherite weapons would deal 100% heat 100% basic damage.
 
 WIP
 
