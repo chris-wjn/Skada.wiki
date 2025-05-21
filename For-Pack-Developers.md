@@ -36,6 +36,8 @@ So, what properties do we ascribe to tiers?
 
 **WEIGHT**: This is the weight of the material in kilograms per cubic inch. I know it's kinda weird to mix metric and imperial, but I wanted to work with the real life material weights, and this is the best unit I could find to give values within a workable range. If you're creating values for a fictional material, make sure to look at the scale of the number that should go here by looking at my json files for the vanilla materials (diamond = 0.06, iron = 0.13, etc).
 
+This is the website I used to get the weight for real life minerals https://www.aqua-calc.com/calculate/volume-to-weight. Obviously, feel free not to use real life values and do whatever you want.
+
 **HARDNESS**: The hardness of the material, which essentially means how hard it is to scratch, dent, or otherwise deform the material in any way. I based this on Mohs Scale, which is a scale from 1-10 rating minerals' hardness. Note that when materials are very hard, they also tend to be very brittle— in real life at least.
 
 **TOUGHNESS**: The opposite of hardness, representing the material's ability to absorb energy before fracturing or breaking. It reflects how well a material can withstand impact, shock, or sudden forces without cracking. Toughness combines two properties: strength (resistance to deformation) and ductility (ability to deform without breaking). As you might expect, when materials are very tough, they tend not to be very hard. Think of plastic, for example.
@@ -70,7 +72,7 @@ The format of the file should look like this (this is minecraft.netherite.json):
   }
 }
 ```
-Now, what should you put for these? That's entirely up to you. Well, except one rule. **Never** put values less than or equal to 0 for weight, hardness, toughness, or flexibility. The game will crash.
+Now, what should you put for these? That's entirely up to you. I based the hardness, toughness and flexibility on a scale of 1-10, but you could very well go over 10 if you wanted to make something a lil crazy. On the other hand, **never** put values less than or equal to 0 for weight, hardness, toughness, or flexibility. The game will crash.
 
 For spread, power budget just represents how much percentage of the weapon's damage will be kept when converting to elemental damage. Essentially just a damage modifier. In the ratios section, you can add however many elements as you want. Any extra percentage will be kept as basic damage. So, in this example, the spread field makes netherite weapons deal 50% heat 50% basic damage. But, if you changed the power budget to, say, 2.0, netherite weapons would deal 100% heat 100% basic damage.
 
