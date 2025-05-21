@@ -86,26 +86,73 @@ Now, open by_item_name.json. We'll start by just adding one entry for a "halberd
 ```
 {
   "halberd": {
-    "size": 14,
+    "size": 9,
     "attackTypes": {
       "skada:slash": {
-        "effectiveWeight": 0.33,
-        "minReach": 0.25,
-        "maxReach": 3.0,
+        "effectiveWeight": 0.7,
+        "minReach": 2.0,
+        "maxReach": 4.5,
         "attackSpeedMod": 1.0
       },
       "skada:thrust": {
-        "effectiveWeight": 0.8,
-        "minReach": 1.0,
-        "maxReach": 3.0,
-        "attackSpeedMod": 0.75
+        "effectiveWeight": 0.5,
+        "minReach": 3.0,
+        "maxReach": 5.0,
+        "attackSpeedMod": 0.9
       }
     }
   }
 }
 ```
+Now, let's go over what each of these properties mean.
 
+**Size**: The amount of material in the business part of the weapon (i.e, not including the handle). This is more or less an arbitrary number that I was basing off of cubic inches. You can find what I put in the default files, but feel free to put whatever you think is accurate.
 
+**Attack Types**: This is where you can define what attack types weapons with this form will have. There's no restrictions on how many attack types a weapon must have, so feel free to give every weapon all 3 attack types, or just 1, or whatever you want for your pack. Personally, I imagine a halberd as being able to slash with the axe part, and poke with the spear part, so I decided to give it a slash attack and a thrust attack. But, if I wanted halberds to only be able to slash, I could do the following:
+```
+{
+  "halberd": {
+    "size": 9,
+    "attackTypes": {
+      "skada:slash": {
+        "effectiveWeight": 0.7,
+        "minReach": 2.0,
+        "maxReach": 4.5,
+        "attackSpeedMod": 1.0
+      }
+    }
+  }
+}
+```
+Or if I wanted halberds to have all three attack types, I could do this:
+```
+{
+  "halberd": {
+    "size": 9,
+    "attackTypes": {
+      "skada:slash": {
+        "effectiveWeight": 0.7,
+        "minReach": 2.0,
+        "maxReach": 4.5,
+        "attackSpeedMod": 1.0
+      },
+      "skada:thrust": {
+        "effectiveWeight": 0.5,
+        "minReach": 3.0,
+        "maxReach": 5.0,
+        "attackSpeedMod": 0.9
+      },
+      "skada:strike": {
+        "effectiveWeight": 0.1,
+        "minReach": 1.0,
+        "maxReach": 3.0,
+        "attackSpeedMod": 1.0
+      }
+    }
+  }
+}
+```
+Obviously, giving weapons more attack types will make them stronger and more versatile, so think about the balancing of you pack when designing these.
 
 WIP
 
