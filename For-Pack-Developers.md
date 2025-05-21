@@ -152,7 +152,15 @@ Or if I wanted halberds to have all three attack types, I could do this:
   }
 }
 ```
-Obviously, giving weapons more attack types will make them stronger and more versatile, so think about the balancing of you pack when designing these.
+Obviously, giving weapons more attack types will make them stronger and more versatile, so think about the balancing of your pack when designing these.
+
+**EFFECTIVE WEIGHT**: The percentage of the weapon's weight that is behind the attack when using that attack. Imagine a sword. When stabbing, the entire weight of the weapon is behind the impact point. When slashing, only part of the blade's weight is behind the impact point.
+
+**MIN REACH**: Minimum distance in blocks the target must be away from the player when using this attack to deal full damage
+
+**MAX REACH**: Maximum distance in blocks the target can be away from the player for this attack to hit
+
+**ATTACK SPEED MODIFIER**: The percentage of the weapon's attack speed that will be used for this attack
 
 WIP
 
