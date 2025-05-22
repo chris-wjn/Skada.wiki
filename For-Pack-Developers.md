@@ -78,6 +78,8 @@ Now, what should you put for these? That's entirely up to you. I based the hardn
 
 ### Form
 
+Form entries are done by matching item names. For example, we'll have an entry for "sword", and then any item with "sword" in its registry name will take the form data for "sword". The matching is word-strict, meaning "Diamond Pickaxe" will not find a match with "Axe", even though the word axe appears in pick**axe**.
+
 Unlike tiers, all your specified form properties are going to be put in one file. So, first, let's go and make that file. Create the following structure.
 
 data/(datapackname)/generator_data/weapon/by_item_name.json
