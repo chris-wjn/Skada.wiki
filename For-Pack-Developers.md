@@ -141,6 +141,8 @@ Well, maybe if you're a psycho or something you would like to do that, but I don
 
 Skada features a way to auto-generate item stats, which should take care of a large portion of the work of balancing items for you. To generate an item's stats, Skada looks at the *material* of the item, and the *form* of the item. Material is what the item is primarily made of (diamond, iron, etc.) and the form is what the item actually _is_ (sword, axe, chestplate, etc.)
 
+Unfortunately, I couldn't think of a clever way to autogenerate stats for mobs, so those have to be done manually.
+
 So how do we use materials and forms to auto-generate item stats? What we'll do is write json files that define properties for these materials and forms, which the algorithm will then combine to make a unique statline for that item.
 
 The properties we assign to the materials and forms of weapons and armour are a bit different, so lets tackle them individually.
@@ -350,6 +352,16 @@ Your datapack should now look something like this!
 
 Maybe missing one or two files depending on what you didn't need. No need to include empty files or folders if you don't actually need all the generator features.
 
-Go ahead and load up your game so we can run the generation commands again.
+Go ahead and load up your game and the run the generation commands again.
 
-WIP
+# Finalizing your datapack
+
+Once you've finished your auto-generation files, go find them in the config folder of your pack instance. We're going to put them into our new datapack.
+
+Put the weapon info jsons (which should be in the format of (namespace).json) into data/(datapackname)/weapon_info
+
+Put the armour info jsons (same name scheme) into data/(datapackname)/armour_info
+
+Put the mob info jsons (yep) into data/(datapackname)/mob_info
+
+And now your pack should be ready to go! Make any final touches to stats you want, for example if the auto-generation algorithm didn't get something quite how you wanted it. Drop this pack into your world folder and you're done.
