@@ -58,19 +58,19 @@ Here's what a typical weapon might look like, with this particular example being
 
 **Attack Types**: Here is where you can define which attack types the weapon can use, and the stats for each of them. You'll notice here that the diamond sword can both slash and thrust. The only requirement here is that a weapon has at least one attack type, and a max of all three. Inside each attack type, there a few stats:
 
-**Max Reach**: Exactly what you might expect. The maximum distance a target can be from the player to be able to hit them. 3 is the default for vanilla minecraft.
+* **Max Reach**: Exactly what you might expect. The maximum distance a target can be from the player to be able to hit them. 3 is the default for vanilla minecraft.
 
-**Attack Speed Mod**: How much of the weapon's attack speed this attack uses, given as a percentage (0.0-1.0). A diamond sword's attack speed is 1.6, so the slash attack has 1.6 attack speed, and the thrust attack has 1.2.
+* **Attack Speed Mod**: How much of the weapon's attack speed this attack uses, given as a percentage (0.0-1.0). A diamond sword's attack speed is 1.6, so the slash attack has 1.6 attack speed, and the thrust attack has 1.2.
 
-**Damage Bonus**: Bonus to attack damage for this attack type. For ranged weapons, this is a flat bonus to projectile velocity.
+* **Damage Bonus**: Bonus to attack damage for this attack type. For ranged weapons, this is a flat bonus to projectile velocity.
 
-**Failchance**: Chance on hit to critically fail.
+* **Failchance**: Chance on hit to critically fail.
 
-**Lethality**: A new stat that interacts with armour toughness. Behaves differently depending on attack type. Read User wiki for detailed explanations.
+* **Lethality**: A new stat that interacts with armour toughness. Behaves differently depending on attack type. Read User wiki for detailed explanations.
 
-**Accuracy**: Percentage accuracy that this attack has. Again, read user wiki for a detailed explanation of this stat.
+* **Accuracy**: Percentage accuracy that this attack has. Again, read user wiki for a detailed explanation of this stat.
 
-**Min Reach**: Minimum distance the target must be _away_ from the player to deal regular damage.
+* **Min Reach**: Minimum distance the target must be _away_ from the player to deal regular damage.
 
 That's it for attack types, let's move on.
 
