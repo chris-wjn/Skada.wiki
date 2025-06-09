@@ -18,18 +18,18 @@ Meet a mob with high thrust resistance? You may want to switch your sword to sla
 
 Attack types determine following stats of a weapon:
 
-Min/Max Reach: The target must be in this ”sweet spot” range for the attack to hit. Too close, and the attack will deal a fraction of its proper damage. Too far, and the attack will miss entirely.
+* Min/Max Reach: The target must be in this ”sweet spot” range for the attack to hit. Too close, and the attack will deal a fraction of its proper damage. Too far, and the attack will miss entirely.
 
-Attack Speed: self-explanatory.
+* Attack Speed: self-explanatory.
 
-Lethality: A stat that represents the cutting power, thrusting power, striking power of a weapon, factoring things like blade weight, flexibity, hardnees, shape, and more. Lethality affects each attack type differently. For slash, lethality gives a damage bonus. For thrust, lethality gives % current hp damage. For strike, lethality gives % armour penetration. The effects of lethality are mitigated by the target’s armour toughness.
+* Lethality: A stat that represents the cutting power, thrusting power, striking power of a weapon, factoring things like blade weight, flexibity, hardnees, shape, and more. Lethality affects each attack type differently. For slash, lethality gives a damage bonus. For thrust, lethality gives % current hp damage. For strike, lethality gives % armour penetration. The effects of lethality are mitigated by the target’s armour toughness.
 
-Aim(melee): A percentage stat that determines how clean of a hit an attack was. Any attack made deals 50-100% of expected damage. The higher the attack’s aim, the higher the chance to do a greater % of expected damage. At 100% aim, the attack will always do full damage.
+* Aim(melee): A percentage stat that determines how clean of a hit an attack was. Any attack made deals 50-100% of expected damage. The higher the attack’s aim, the higher the chance to do a greater % of expected damage. At 100% aim, the attack will always do full damage.
 
-Aim(ranged): A percentage stat that affects projectile deviation from the crosshair. 75% is vanilla bow accuracy, and 100% means the projectile will go exactly where the crosshair is pointed every time.
+* Aim(ranged): A percentage stat that affects projectile deviation from the crosshair. 75% is vanilla bow accuracy, and 100% means the projectile will go exactly where the crosshair is pointed every time.
 
-Damage Bonus(melee): A bonus to attack damage for an attack. This is usually not used, but can be set in configs to help balance weapons.
+* Damage Bonus(melee): A bonus to attack damage for an attack. This is usually not used, but can be set in configs to help balance weapons.
 
-Velocity(ranged): The velocity of the ranged weapon. Since projectiles deal damage according to speed, the damage bonus field in the json entry for ranged weapons are converted to velocity bonus.
+* Velocity(ranged): The velocity of the ranged weapon. Since projectiles deal damage according to speed, the damage bonus field in the json entry for ranged weapons are converted to velocity bonus.
 
 WIP
