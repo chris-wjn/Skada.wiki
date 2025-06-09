@@ -76,6 +76,8 @@ That's it for attack types, let's move on.
 
 **Weight**: Only used in auto-generation as of now, more features planned for later. Touching this shouldn't actually do anything yet.
 
+To denote a weapon as ranged, add a field called `ignore_attributes: true`. This will ensure Skada knows which weapons shouldn't have their attributes transferred to the player.
+
 ```
 "leather_chestplate": {
     "elemental_resists": {
