@@ -20,6 +20,8 @@ These json files _could_ technically be created manually, but as you can imagine
 
 Now, in the config folder of your pack, navigate to the skada folder to find all the new files that were just generated. Take a peek inside, and let's quickly go over what we're looking at.
 
+### Weapons
+
 ```
 "diamond_sword": {
     "attack_types": {
@@ -60,7 +62,7 @@ Here's what a typical weapon might look like, with this particular example being
 
 **Attack Speed Mod**: How much of the weapon's attack speed this attack uses, given as a percentage (0.0-1.0). A diamond sword's attack speed is 1.6, so the slash attack has 1.6 attack speed, and the thrust attack has 1.2.
 
-**Damage Bonus**: Bonus to attack damage for this attack type.
+**Damage Bonus**: Bonus to attack damage for this attack type. For ranged weapons, this is a flat bonus to projectile velocity.
 
 **Failchance**: Chance on hit to critically fail.
 
@@ -76,7 +78,9 @@ That's it for attack types, let's move on.
 
 **Weight**: Only used in auto-generation as of now, more features planned for later. Touching this shouldn't actually do anything yet.
 
-To denote a weapon as ranged, add a field called `ignore_attributes: true`. This will ensure Skada knows which weapons shouldn't have their attributes transferred to the player.
+To denote a weapon as ranged, add a field called `ignore_attributes: true`. This will ensure Skada knows which weapons shouldn't have their attributes transferred to the player, and have their damage bonus converted to velocity bonus.
+
+### Armour
 
 ```
 "leather_chestplate": {
@@ -101,6 +105,8 @@ This is what an entry for armour might look like.
 **Armour Bonus**: Addition modifier for vanilla armour attribute. Can be negative.
 
 **Armour Toughness**: Addition modifier for vanilla armour toughness. Can be negative. Reminder that Skada uses armour toughness a lot more than vanilla, so most if not all armour sets should include some level of armour toughness.
+
+### Mobs
 
 ```
 "magma_cube": {
