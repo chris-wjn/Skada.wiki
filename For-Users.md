@@ -12,7 +12,7 @@ Resistance is the defensive attribute for each element and is applied to every l
 
 Attack types are the ”modes” a weapon can switch between which influence their stats to a great degree. There are 3 attack types in Skada— Strike, Thrust, and Slash. A weapon can have 1, 2, or all 3 attack types.
 
-First and foremost, each attack type has a resistance attribute that functions in the same way as elemental resistance. Attack type resistances are more powerful and elemental resistances because they apply to the total damage of an attack instead of just 1 element.
+First and foremost, each attack type has a resistance attribute that functions in the same way as elemental resistance. Attack type resistances are more powerful than elemental resistances because they apply to the total damage of an attack instead of just 1 element.
 
 Meet a mob with high thrust resistance? You may want to switch your sword to slashing mode.
 
